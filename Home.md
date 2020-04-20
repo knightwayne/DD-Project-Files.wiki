@@ -48,7 +48,7 @@ stations and being able to view data along a large time-zone.</p>
 
 <li>
     <b>Obtaining SDR file from DSGN Station and parallely processing data</b><br><br>
-    <img src="https://github.com/knightwayne/DD-Project-Files/blob/master/images/ParallelProcessing.png" width="60%">
+    <img src="https://github.com/knightwayne/DD-Project-Files/blob/master/images/ParallelProcessing.png" width="95%">
     <br><br>
     This image clarifies the parallel processing of multiple singals from record stations, and storing it in JSON format in **Collection database.
     This is done using **misc.py.
@@ -94,7 +94,7 @@ stations and being able to view data along a large time-zone.</p>
 
 <li>
     <b>Time Scrolling</b><br><br>
-    <img src="https://github.com/knightwayne/DD-Project-Files/blob/master/images/WorldMapTimelineScroll.gif" width="60%">
+    <img src="https://github.com/knightwayne/DD-Project-Files/blob/master/images/WorldMapTimelineScroll.gif" width="95%">
     <br><br>
     For representation purposes, a gif showing the spread of coronavirus in the world map, across a time range is used.
     A feature similar to this would be used for scrolling through the time.
